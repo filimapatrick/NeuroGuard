@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use NeuroGuard in your research, please cite it as below."
+authors:
+  - family-names: "Filima"
+    given-names: "Patrick"
+title: "NeuroGuard: An Open-Source Neuroinformatics Operating System for Reproducible Neuroscience"
+version: 1.0.0
+date-released: 2026-06-29
+url: "https://github.com/yourusername/NeuroGuard"
